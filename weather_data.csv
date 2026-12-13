@@ -1,106 +1,106 @@
-date,weather_code,temperature_max,temperature_min,rain_prob,day,weather,City,lat,lon,forecast_flag,us_aqi_status,pm2_5,us_aqi
-2026-12-05,63,19.7,10.4,18,Sat,Rain,New York,40.7128,-74.006,current,N/A,,
-2026-12-06,53,12.4,5.2,5,Sun,Drizzle,New York,40.7128,-74.006,current,N/A,,
-2026-12-07,63,18.8,5.3,25,Mon,Rain,New York,40.7128,-74.006,current,N/A,,
-2026-12-08,3,10.2,2.5,0,Tue,Overcast,New York,40.7128,-74.006,current,N/A,,
-2026-12-09,3,11.4,1.3,0,Wed,Overcast,New York,40.7128,-74.006,current,N/A,,
-2026-12-10,3,10.6,2.7,1,Thu,Overcast,New York,40.7128,-74.006,current,N/A,,
-2026-12-11,3,10.3,4.6,3,Fri,Overcast,New York,40.7128,-74.006,current,N/A,,
-2026-12-12,3,9.3,2.1,0,Sat,Overcast,New York,40.7128,-74.006,current,N/A,,
-2026-12-13,3,12.4,2.0,1,Sun,Overcast,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-14,80,15.6,8.8,59,Mon,Light Showers,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-15,53,15.7,9.9,37,Tue,Drizzle,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-16,3,9.9,3.0,12,Wed,Overcast,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-17,3,6.2,2.0,2,Thu,Overcast,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-18,61,7.1,4.6,17,Fri,Light Rain,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-19,3,7.1,3.0,7,Sat,Overcast,New York,40.7128,-74.006,forecast,N/A,,
-2026-12-05,51,35.1,26.1,13,Sat,Light Drizzle,Bangkok,13.7563,100.5018,current,Moderate,30.5,93.5
-2026-12-06,51,34.8,26.2,18,Sun,Light Drizzle,Bangkok,13.7563,100.5018,current,Moderate,23.45,99.5
-2026-12-07,51,33.6,26.3,22,Mon,Light Drizzle,Bangkok,13.7563,100.5018,current,Moderate,12.45,69.5
-2026-12-08,51,34.2,27.0,27,Tue,Light Drizzle,Bangkok,13.7563,100.5018,current,Moderate,19.25,60.0
-2026-12-09,51,35.8,26.8,15,Wed,Light Drizzle,Bangkok,13.7563,100.5018,current,Moderate,39.1,87.5
-2026-12-10,95,31.8,24.3,57,Thu,Thunderstorm,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups,35.35,119.0
-2026-12-11,80,32.9,26.7,29,Fri,Light Showers,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups,37.2,122.5
-2026-12-12,55,33.9,26.6,32,Sat,Heavy Drizzle,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups,29.5,116.0
-2026-12-13,3,35.2,26.5,7,Sun,Overcast,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-14,51,35.7,26.9,11,Mon,Light Drizzle,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-15,53,34.6,27.2,28,Tue,Drizzle,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-16,53,34.0,24.3,17,Wed,Drizzle,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-17,51,33.7,25.0,8,Thu,Light Drizzle,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-18,1,35.1,25.4,6,Fri,Mainly Clear,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-19,1,35.7,25.9,6,Sat,Mainly Clear,Bangkok,13.7563,100.5018,forecast,N/A,,
-2026-12-05,65,9.2,3.2,54,Sat,Heavy Rain,Seoul,37.5665,126.978,current,Unhealthy for Sensitive Groups,36.0,105.0
-2026-12-06,53,11.2,8.9,51,Sun,Drizzle,Seoul,37.5665,126.978,current,Moderate,6.300000000000001,61.0
-2026-12-07,65,12.1,7.5,78,Mon,Heavy Rain,Seoul,37.5665,126.978,current,Good,6.35,32.0
-2026-12-08,61,8.0,6.8,66,Tue,Light Rain,Seoul,37.5665,126.978,current,Good,6.949999999999999,37.5
-2026-12-09,51,6.8,4.9,79,Wed,Light Drizzle,Seoul,37.5665,126.978,current,Good,7.3,38.5
-2026-12-10,61,5.1,2.4,78,Thu,Light Rain,Seoul,37.5665,126.978,current,Good,12.649999999999999,39.5
-2026-12-11,2,6.8,1.4,7,Fri,Partly Cloudy,Seoul,37.5665,126.978,current,Moderate,21.0,73.0
-2026-12-12,2,5.5,-2.2,0,Sat,Partly Cloudy,Seoul,37.5665,126.978,current,Moderate,33.5,84.5
-2026-12-13,3,5.7,0.4,7,Sun,Overcast,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-14,51,8.1,3.3,12,Mon,Light Drizzle,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-15,3,6.5,2.3,7,Tue,Overcast,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-16,53,4.8,3.1,68,Wed,Drizzle,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-17,53,6.5,1.0,27,Thu,Drizzle,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-18,3,2.5,-4.9,0,Fri,Overcast,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-19,3,0.6,-5.4,2,Sat,Overcast,Seoul,37.5665,126.978,forecast,N/A,,
-2026-12-05,3,10.4,9.0,0,Sat,Overcast,London,51.5074,-0.1278,current,Moderate,22.05,72.5
-2026-12-06,3,9.4,8.5,0,Sun,Overcast,London,51.5074,-0.1278,current,Moderate,20.35,71.0
-2026-12-07,3,9.2,6.1,0,Mon,Overcast,London,51.5074,-0.1278,current,Moderate,20.8,71.0
-2026-12-08,51,9.8,6.9,11,Tue,Light Drizzle,London,51.5074,-0.1278,current,Moderate,19.65,71.5
-2026-12-09,51,12.5,9.8,32,Wed,Light Drizzle,London,51.5074,-0.1278,current,Moderate,5.05,55.5
-2026-12-10,53,12.3,10.2,32,Thu,Drizzle,London,51.5074,-0.1278,current,Good,3.2,26.0
-2026-12-11,51,10.2,1.7,17,Fri,Light Drizzle,London,51.5074,-0.1278,current,Good,4.8,23.0
-2026-12-12,51,10.7,-0.0,9,Sat,Light Drizzle,London,51.5074,-0.1278,current,Moderate,12.7,60.5
-2026-12-13,55,10.7,6.7,14,Sun,Heavy Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-14,51,11.6,6.7,1,Mon,Light Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-15,51,13.3,11.6,6,Tue,Light Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-16,51,11.7,9.0,20,Wed,Light Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-17,51,9.7,6.5,31,Thu,Light Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-18,61,10.2,3.0,32,Fri,Light Rain,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-19,51,9.0,1.3,53,Sat,Light Drizzle,London,51.5074,-0.1278,forecast,N/A,,
-2026-12-05,80,25.7,17.5,29,Sat,Light Showers,Shanghai,31.2304,121.4737,current,Unhealthy for Sensitive Groups,34.2,114.5
-2026-12-06,53,27.9,17.9,27,Sun,Drizzle,Shanghai,31.2304,121.4737,current,Unhealthy for Sensitive Groups,80.35,147.0
-2026-12-07,53,22.6,11.7,11,Mon,Drizzle,Shanghai,31.2304,121.4737,current,Unhealthy,41.45,171.0
-2026-12-08,81,11.6,8.6,57,Tue,Showers,Shanghai,31.2304,121.4737,current,Moderate,15.9,71.5
-2026-12-09,53,9.5,6.6,34,Wed,Drizzle,Shanghai,31.2304,121.4737,current,Moderate,21.299999999999997,70.0
-2026-12-10,53,8.6,4.6,19,Thu,Drizzle,Shanghai,31.2304,121.4737,current,Moderate,35.6,78.0
-2026-12-11,51,9.3,4.3,4,Fri,Light Drizzle,Shanghai,31.2304,121.4737,current,Unhealthy,59.8,158.0
-2026-12-12,80,12.4,8.2,23,Sat,Light Showers,Shanghai,31.2304,121.4737,current,Unhealthy for Sensitive Groups,30.0,116.0
-2026-12-13,80,13.2,9.7,99,Sun,Light Showers,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-14,53,9.9,5.9,34,Mon,Drizzle,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-15,55,7.8,5.2,20,Tue,Heavy Drizzle,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-16,80,6.2,3.5,48,Wed,Light Showers,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-17,53,7.6,1.9,13,Thu,Drizzle,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-18,55,11.1,6.3,52,Fri,Heavy Drizzle,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-19,80,9.5,5.7,89,Sat,Light Showers,Shanghai,31.2304,121.4737,forecast,N/A,,
-2026-12-05,3,16.5,5.3,1,Sat,Overcast,Tokyo,35.6895,139.6917,current,Unhealthy for Sensitive Groups,63.3,140.0
-2026-12-06,51,19.3,8.4,32,Sun,Light Drizzle,Tokyo,35.6895,139.6917,current,Unhealthy for Sensitive Groups,41.8,143.5
-2026-12-07,61,12.0,11.1,55,Mon,Light Rain,Tokyo,35.6895,139.6917,current,Moderate,17.200000000000003,86.0
-2026-12-08,63,20.5,10.8,45,Tue,Rain,Tokyo,35.6895,139.6917,current,Moderate,30.85,73.0
-2026-12-09,61,12.3,8.3,89,Wed,Light Rain,Tokyo,35.6895,139.6917,current,Moderate,13.7,78.5
-2026-12-10,63,8.3,5.4,53,Thu,Rain,Tokyo,35.6895,139.6917,current,Moderate,14.7,56.0
-2026-12-11,51,12.6,5.3,14,Fri,Light Drizzle,Tokyo,35.6895,139.6917,current,Moderate,25.05,61.0
-2026-12-12,3,14.3,7.9,10,Sat,Overcast,Tokyo,35.6895,139.6917,current,Unhealthy for Sensitive Groups,43.6,130.5
-2026-12-13,61,10.3,5.5,13,Sun,Light Rain,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-14,61,6.3,5.5,68,Mon,Light Rain,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-15,3,7.4,4.4,1,Tue,Overcast,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-16,3,8.6,3.2,4,Wed,Overcast,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-17,81,7.0,3.5,43,Thu,Showers,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-18,45,15.8,4.4,1,Fri,Fog,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-19,51,12.2,5.3,9,Sat,Light Drizzle,Tokyo,35.6895,139.6917,forecast,N/A,,
-2026-12-05,51,5.2,3.1,23,Sat,Light Drizzle,Beijing,39.9042,116.4074,current,Very Unhealthy,146.0,272.0
-2026-12-06,85,4.2,-1.3,56,Sun,Light Snow Showers,Beijing,39.9042,116.4074,current,Very Unhealthy,100.6,253.0
-2026-12-07,73,0.4,-4.1,16,Mon,Snow,Beijing,39.9042,116.4074,current,Unhealthy,95.0,182.0
-2026-12-08,3,-0.3,-5.2,0,Tue,Overcast,Beijing,39.9042,116.4074,current,Unhealthy,80.80000000000001,172.5
-2026-12-09,3,-2.4,-8.7,0,Wed,Overcast,Beijing,39.9042,116.4074,current,Very Unhealthy,160.9,247.5
-2026-12-10,73,-2.0,-6.6,17,Thu,Snow,Beijing,39.9042,116.4074,current,Very Unhealthy,152.95,235.0
-2026-12-11,3,-3.7,-11.0,0,Fri,Overcast,Beijing,39.9042,116.4074,current,Very Unhealthy,141.35,244.0
-2026-12-12,3,-1.8,-9.0,0,Sat,Overcast,Beijing,39.9042,116.4074,current,Hazardous,250.05,344.0
-2026-12-13,3,0.6,-7.5,0,Sun,Overcast,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-14,2,-2.6,-10.0,0,Mon,Partly Cloudy,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-15,3,-2.6,-12.1,0,Tue,Overcast,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-16,3,-1.3,-9.0,1,Wed,Overcast,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-17,2,3.6,-8.7,0,Thu,Partly Cloudy,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-18,3,0.2,-6.8,0,Fri,Overcast,Beijing,39.9042,116.4074,forecast,N/A,,
-2026-12-19,3,-0.4,-8.3,0,Sat,Overcast,Beijing,39.9042,116.4074,forecast,N/A,,
+date,weather_code,temperature_max,temperature_min,rain_prob,day,weather,pm2_5,us_aqi,City,lat,lon,forecast_flag,us_aqi_status
+2026-12-06,85,4.2,-1.3,56,Sun,Light Snow Showers,100.6,253.0,Beijing,39.9042,116.4074,current,Very Unhealthy
+2026-12-07,73,0.4,-4.1,16,Mon,Snow,95.0,182.0,Beijing,39.9042,116.4074,current,Unhealthy
+2026-12-08,3,-0.3,-5.2,0,Tue,Overcast,80.80000000000001,172.5,Beijing,39.9042,116.4074,current,Unhealthy
+2026-12-09,3,-2.4,-8.7,0,Wed,Overcast,160.9,247.5,Beijing,39.9042,116.4074,current,Very Unhealthy
+2026-12-10,73,-2.0,-6.6,17,Thu,Snow,152.95,235.0,Beijing,39.9042,116.4074,current,Very Unhealthy
+2026-12-11,3,-3.7,-11.0,0,Fri,Overcast,141.35,244.0,Beijing,39.9042,116.4074,current,Very Unhealthy
+2026-12-12,3,-2.0,-9.0,0,Sat,Overcast,228.85,333.0,Beijing,39.9042,116.4074,current,Hazardous
+2026-12-13,3,0.1,-6.7,0,Sun,Overcast,96.85,276.5,Beijing,39.9042,116.4074,current,Very Unhealthy
+2026-12-14,1,-2.6,-9.7,0,Mon,Mainly Clear,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-15,3,-2.6,-12.0,0,Tue,Overcast,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-16,3,-1.4,-8.8,0,Wed,Overcast,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-17,3,3.5,-8.8,0,Thu,Overcast,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-18,3,0.2,-6.8,0,Fri,Overcast,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-19,3,0.3,-8.9,0,Sat,Overcast,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-20,2,1.1,-9.7,0,Sun,Partly Cloudy,,,Beijing,39.9042,116.4074,forecast,N/A
+2026-12-06,51,34.8,26.2,18,Sun,Light Drizzle,23.45,99.5,Bangkok,13.7563,100.5018,current,Moderate
+2026-12-07,51,33.6,26.3,22,Mon,Light Drizzle,12.45,69.5,Bangkok,13.7563,100.5018,current,Moderate
+2026-12-08,51,34.2,27.0,27,Tue,Light Drizzle,19.25,60.0,Bangkok,13.7563,100.5018,current,Moderate
+2026-12-09,51,35.8,26.8,15,Wed,Light Drizzle,39.1,87.5,Bangkok,13.7563,100.5018,current,Moderate
+2026-12-10,95,31.8,24.3,57,Thu,Thunderstorm,35.35,119.0,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups
+2026-12-11,80,32.9,26.7,29,Fri,Light Showers,37.2,122.5,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups
+2026-12-12,51,34.8,26.6,25,Sat,Light Drizzle,28.9,116.0,Bangkok,13.7563,100.5018,current,Unhealthy for Sensitive Groups
+2026-12-13,51,33.5,26.4,9,Sun,Light Drizzle,25.45,88.5,Bangkok,13.7563,100.5018,current,Moderate
+2026-12-14,51,34.2,25.9,8,Mon,Light Drizzle,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-15,55,34.8,26.5,19,Tue,Heavy Drizzle,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-16,53,34.8,26.7,8,Wed,Drizzle,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-17,51,34.9,26.1,10,Thu,Light Drizzle,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-18,2,35.6,26.1,5,Fri,Partly Cloudy,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-19,3,36.1,26.1,5,Sat,Overcast,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-20,51,34.9,27.0,12,Sun,Light Drizzle,,,Bangkok,13.7563,100.5018,forecast,N/A
+2026-12-06,3,9.4,8.5,0,Sun,Overcast,20.35,71.0,London,51.5074,-0.1278,current,Moderate
+2026-12-07,3,9.2,6.1,0,Mon,Overcast,20.8,71.0,London,51.5074,-0.1278,current,Moderate
+2026-12-08,51,9.8,6.9,11,Tue,Light Drizzle,19.65,71.5,London,51.5074,-0.1278,current,Moderate
+2026-12-09,51,12.5,9.8,32,Wed,Light Drizzle,5.05,55.5,London,51.5074,-0.1278,current,Moderate
+2026-12-10,53,12.3,10.2,32,Thu,Drizzle,3.2,26.0,London,51.5074,-0.1278,current,Good
+2026-12-11,51,10.2,1.7,17,Fri,Light Drizzle,4.8,23.0,London,51.5074,-0.1278,current,Good
+2026-12-12,3,10.9,-0.0,12,Sat,Overcast,12.7,60.5,London,51.5074,-0.1278,current,Moderate
+2026-12-13,61,11.0,7.7,18,Sun,Light Rain,4.45,33.0,London,51.5074,-0.1278,current,Good
+2026-12-14,3,12.9,7.9,1,Mon,Overcast,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-15,3,13.7,11.1,1,Tue,Overcast,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-16,61,11.5,7.6,21,Wed,Light Rain,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-17,61,9.8,6.9,35,Thu,Light Rain,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-18,51,9.5,8.0,34,Fri,Light Drizzle,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-19,80,10.5,2.9,45,Sat,Light Showers,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-20,53,6.2,1.9,18,Sun,Drizzle,,,London,51.5074,-0.1278,forecast,N/A
+2026-12-06,53,11.2,8.9,51,Sun,Drizzle,6.300000000000001,61.0,Seoul,37.5665,126.978,current,Moderate
+2026-12-07,65,12.1,7.5,78,Mon,Heavy Rain,6.35,32.0,Seoul,37.5665,126.978,current,Good
+2026-12-08,61,8.0,6.8,66,Tue,Light Rain,6.949999999999999,37.5,Seoul,37.5665,126.978,current,Good
+2026-12-09,51,6.8,4.9,79,Wed,Light Drizzle,7.3,38.5,Seoul,37.5665,126.978,current,Good
+2026-12-10,61,5.1,2.4,78,Thu,Light Rain,12.649999999999999,39.5,Seoul,37.5665,126.978,current,Good
+2026-12-11,2,6.8,1.4,7,Fri,Partly Cloudy,21.0,73.0,Seoul,37.5665,126.978,current,Moderate
+2026-12-12,3,5.5,-2.2,0,Sat,Overcast,33.5,84.5,Seoul,37.5665,126.978,current,Moderate
+2026-12-13,51,5.7,0.1,9,Sun,Light Drizzle,27.15,106.0,Seoul,37.5665,126.978,current,Unhealthy for Sensitive Groups
+2026-12-14,51,6.5,1.8,12,Mon,Light Drizzle,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-15,2,6.3,1.6,4,Tue,Partly Cloudy,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-16,53,5.8,2.4,55,Wed,Drizzle,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-17,55,6.3,2.0,32,Thu,Heavy Drizzle,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-18,3,2.6,-3.3,0,Fri,Overcast,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-19,3,0.4,-5.0,6,Sat,Overcast,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-20,71,2.6,-1.6,17,Sun,Light Snow,,,Seoul,37.5665,126.978,forecast,N/A
+2026-12-06,53,12.4,5.2,5,Sun,Drizzle,7.75,39.0,New York,40.7128,-74.006,current,Good
+2026-12-07,63,18.8,5.3,25,Mon,Rain,3.6,42.5,New York,40.7128,-74.006,current,Good
+2026-12-08,3,10.2,2.5,0,Tue,Overcast,6.15,25.0,New York,40.7128,-74.006,current,Good
+2026-12-09,3,11.4,1.3,0,Wed,Overcast,12.399999999999999,53.0,New York,40.7128,-74.006,current,Moderate
+2026-12-10,3,10.6,2.7,1,Thu,Overcast,24.75,111.0,New York,40.7128,-74.006,current,Unhealthy for Sensitive Groups
+2026-12-11,3,10.3,4.6,3,Fri,Overcast,17.450000000000003,70.0,New York,40.7128,-74.006,current,Moderate
+2026-12-12,3,9.6,2.9,0,Sat,Overcast,4.65,56.5,New York,40.7128,-74.006,current,Moderate
+2026-12-13,3,11.8,1.2,1,Sun,Overcast,16.799999999999997,70.5,New York,40.7128,-74.006,current,Moderate
+2026-12-14,65,15.8,5.4,46,Mon,Heavy Rain,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-15,51,15.4,10.7,53,Tue,Light Drizzle,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-16,53,10.7,3.4,27,Wed,Drizzle,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-17,2,6.7,2.9,2,Thu,Partly Cloudy,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-18,3,7.8,4.4,11,Fri,Overcast,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-19,3,5.8,2.4,1,Sat,Overcast,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-20,3,5.5,1.3,4,Sun,Overcast,,,New York,40.7128,-74.006,forecast,N/A
+2026-12-06,51,19.3,8.4,32,Sun,Light Drizzle,41.8,143.5,Tokyo,35.6895,139.6917,current,Unhealthy for Sensitive Groups
+2026-12-07,61,12.0,11.1,55,Mon,Light Rain,17.200000000000003,86.0,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-08,63,20.5,10.8,45,Tue,Rain,30.85,73.0,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-09,61,12.3,8.3,89,Wed,Light Rain,13.7,78.5,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-10,63,8.3,5.4,53,Thu,Rain,14.7,56.0,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-11,51,12.6,5.3,14,Fri,Light Drizzle,25.05,61.0,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-12,3,14.3,8.0,7,Sat,Overcast,43.6,130.5,Tokyo,35.6895,139.6917,current,Unhealthy for Sensitive Groups
+2026-12-13,63,10.7,5.0,25,Sun,Rain,27.35,96.0,Tokyo,35.6895,139.6917,current,Moderate
+2026-12-14,63,7.0,5.6,61,Mon,Rain,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-15,2,8.3,4.3,3,Tue,Partly Cloudy,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-16,3,7.6,2.5,7,Wed,Overcast,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-17,51,9.9,5.6,47,Thu,Light Drizzle,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-18,2,15.5,5.9,0,Fri,Partly Cloudy,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-19,53,13.2,6.2,18,Sat,Drizzle,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-20,81,9.0,4.0,87,Sun,Showers,,,Tokyo,35.6895,139.6917,forecast,N/A
+2026-12-06,53,27.9,17.9,27,Sun,Drizzle,80.35,147.0,Shanghai,31.2304,121.4737,current,Unhealthy for Sensitive Groups
+2026-12-07,53,22.6,11.7,11,Mon,Drizzle,41.45,171.0,Shanghai,31.2304,121.4737,current,Unhealthy
+2026-12-08,81,11.6,8.6,57,Tue,Showers,15.9,71.5,Shanghai,31.2304,121.4737,current,Moderate
+2026-12-09,53,9.5,6.6,34,Wed,Drizzle,21.299999999999997,70.0,Shanghai,31.2304,121.4737,current,Moderate
+2026-12-10,53,8.6,4.6,19,Thu,Drizzle,35.6,78.0,Shanghai,31.2304,121.4737,current,Moderate
+2026-12-11,51,9.3,4.3,4,Fri,Light Drizzle,59.8,158.0,Shanghai,31.2304,121.4737,current,Unhealthy
+2026-12-12,80,12.4,8.2,25,Sat,Light Showers,29.25,116.0,Shanghai,31.2304,121.4737,current,Unhealthy for Sensitive Groups
+2026-12-13,81,13.0,9.8,100,Sun,Showers,20.95,90.5,Shanghai,31.2304,121.4737,current,Moderate
+2026-12-14,53,9.8,5.2,37,Mon,Drizzle,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-15,53,7.7,4.8,10,Tue,Drizzle,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-16,80,5.6,3.1,37,Wed,Light Showers,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-17,51,6.2,1.1,7,Thu,Light Drizzle,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-18,53,10.6,5.2,65,Fri,Drizzle,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-19,81,9.0,6.3,95,Sat,Showers,,,Shanghai,31.2304,121.4737,forecast,N/A
+2026-12-20,53,7.7,1.1,37,Sun,Drizzle,,,Shanghai,31.2304,121.4737,forecast,N/A
